@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cho Tokimeki♡ Sendenbu — Kansai Pia Interview (English Translation)</title>
+<style>
+  body {
+    font-family: 'Georgia', serif;
+    background: #f5f5f5;
+    color: #222;
+    margin: 0;
+    padding: 0;
+  }
+
+  .page-wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+    background: #fff;
+  }
+
+  .header-image {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 28px;
+    border-radius: 4px;
+  }
+
+  .breadcrumb {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 10px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .breadcrumb span { margin: 0 6px; color: #ccc; }
+
+  .meta {
+    font-size: 12px;
+    color: #1a6fc4;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  h1 {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1.45;
+    margin: 0 0 6px;
+    color: #111;
+  }
+
+  .subtitle {
+    font-size: 16px;
+    color: #555;
+    font-style: italic;
+    margin-bottom: 10px;
+  }
+
+  .intro {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.75;
+    margin-bottom: 36px;
+    border-left: 4px solid #1a6fc4;
+    padding-left: 14px;
+    background: #f0f6ff;
+    padding: 14px 14px 14px 18px;
+    border-radius: 0 4px 4px 0;
+  }
+
+  .question {
+    font-size: 15px;
+    font-weight: bold;
+    color: #111;
+    margin: 32px 0 14px;
+    padding: 10px 14px;
+    background: #f0f6ff;
+    border-left: 4px solid #1a6fc4;
+    line-height: 1.5;
+  }
+
+  .speaker {
+    font-weight: bold;
+    color: #1a6fc4;
+  }
+
+  .speech {
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 12px 0;
+    color: #222;
+  }
+
+  em.song { font-style: italic; color: #444; }
+
+  .photo-single {
+    margin: 28px 0;
+    text-align: center;
+  }
+  .photo-single img {
+    max-width: 100%;
+    border-radius: 4px;
+    display: inline-block;
+  }
+  .photo-single figcaption {
+    font-size: 12px;
+    color: #888;
+    margin-top: 6px;
+  }
+
+  .photo-pair {
+    display: flex;
+    gap: 12px;
+    margin: 28px 0;
+  }
+  .photo-pair figure {
+    flex: 1;
+    margin: 0;
+    text-align: center;
+  }
+  .photo-pair figure img {
+    width: 100%;
+    display: block;
+    border-radius: 4px;
+    object-fit: cover;
+  }
+  .photo-pair figure figcaption {
+    font-size: 12px;
+    color: #888;
+    margin-top: 5px;
+  }
+
+  hr.divider {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 36px 0;
+  }
+
+  /* Release / tracklist box */
+  .release-box {
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 20px 24px;
+    margin: 32px 0;
+  }
+  .release-box h2 {
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #1a6fc4;
+    margin: 0 0 14px;
+  }
+  .release-box .edition {
+    font-weight: bold;
+    font-size: 14px;
+    margin: 16px 0 4px;
+    color: #111;
+  }
+  .release-box p, .release-box li {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.7;
+    margin: 2px 0;
+  }
+  .release-box ol {
+    padding-left: 20px;
+    margin: 6px 0;
+  }
+  .release-box .cover-pair {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  .release-box .cover-pair img {
+    width: 140px;
+    border-radius: 3px;
+    flex-shrink: 0;
+  }
+
+  /* Profile box */
+  .profile-box {
+    background: #f0f6ff;
+    border-left: 4px solid #1a6fc4;
+    padding: 16px 20px;
+    margin: 32px 0;
+    border-radius: 0 4px 4px 0;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #444;
+  }
+  .profile-box strong { display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #1a6fc4; margin-bottom: 8px; }
+
+  /* Live info */
+  .live-box {
+    margin: 32px 0;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .live-box h2 {
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #fff;
+    background: #1a6fc4;
+    margin: 0;
+    padding: 10px 18px;
+  }
+  .live-box .live-inner {
+    padding: 16px 20px;
+  }
+  .live-event {
+    margin-bottom: 18px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #444;
+  }
+  .live-event:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+  .live-event strong { display: block; font-size: 14px; color: #111; margin-bottom: 4px; }
+  .sold-out { color: #c0392b; font-weight: bold; }
+
+  .credits {
+    margin-top: 32px;
+    font-size: 12px;
+    color: #999;
+    text-align: right;
+  }
+
+  .footnote {
+    font-size: 11px;
+    color: #bbb;
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+  }
+
+  @media (max-width: 560px) {
+    .photo-pair { flex-direction: column; }
+    .release-box .cover-pair { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <!-- Header image -->
+  <img class="header-image" src="https://kansai.pia.co.jp/interview/assets_c/2026/03/tokisen260325-3-thumb-960x640-64944.jpg" alt="Haruka Koizumi and Hiyori Yoshikawa">
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">pia Kansai Web<span>›</span>Interview &amp; Report</div>
+
+  <!-- Meta -->
+  <div class="meta">pia Kansai Web — Updated March 25, 2026</div>
+
+  <!-- Title -->
+  <h1>Completing a New Work That Recognizes Each Other, Overcoming Every Wall, Moving One Step Further</h1>
+  <p class="subtitle">Cho Tokimeki♡ Sendenbu Interview</p>
+
+  <!-- Intro -->
+  <p class="intro">
+    Cho Tokimeki♡ Sendenbu, who announced their new album <em>Tokimeki Egao</em> on March 4th, make their first-ever appearance on pia Kansai Web. Representing the group for this interview are Haruka Koizumi (Oharu) and Hiyori Yoshikawa (Hiyorin). They spoke at length about the new album — the final release of their 10th anniversary year — as well as their ten-year journey, the viral hits they keep producing one after another, and even ideas for new songs.
+  </p>
+
+  <!-- Release box -->
+  <div class="release-box">
+    <h2>Release</h2>
+    <div class="cover-pair">
+      <img src="https://kansai.pia.co.jp/interview/images/tokisen260325-1.jpg" alt="Tokimeki Egao Limited Edition cover">
+      <img src="https://kansai.pia.co.jp/interview/images/tokisen260325-2.jpg" alt="Tokimeki Egao Regular Edition cover">
+    </div>
+    <p><strong>Album <em>Tokimeki Egao</em></strong> — On sale now</p>
+
+    <div class="edition">First Press Limited Edition (CD + 2 Blu-ray + KiT ALBUM) — ¥18,000 / AVZD-63833/B～D</div>
+    <p><em>DISC 1 tracklist:</em></p>
+    <ol>
+      <li>Sekai de Ichiban Idol (World's Number One Idol)</li>
+      <li>Egao de Chō Kansha (Super Thanks with a Smile)</li>
+      <li>Watashi ga Choco desu♡ (I Am the Chocolate♡) <em>— Image song for すぱのび×Philadelphia Cream Cheese Valentine campaign #KoisuruSweetsBu</em></li>
+      <li>Kirakira Mirai (Sparkling Future) <em>— NHK "Minna no Uta" new song, Aug–Sep 2025</em></li>
+      <li>Gamengoshi no Angel (Angel Through the Screen)</li>
+      <li>Acchi Muite Kyun <em>— Opening theme for Yomiuri TV Drama DiVE "Warui no wa Anata Desu"</em></li>
+      <li>JIRI JIRI</li>
+      <li>Himitsu no Fufufu <em>— Ending theme for TV anime "Himitsu no Aikatsu Ring-hen"</em></li>
+      <li>Heart na Mune no Uchi♡ <em>— Opening theme for Chukyo TV / NTV "Ebi datte Tai ga Tsuri Tai"</em></li>
+      <li>Suki Suki Sukippu!</li>
+      <li>Kaika Sengen! (Blooming Declaration!) <em>— Theme song for "Himitsu no Aikatsu: Mankai Buzzrium Live!" (film)</em></li>
+      <li>Born To Be Smile</li>
+    </ol>
+
+    <div class="edition">Regular Edition (CD Only) — ¥3,500 / AVCD-63840</div>
+    <p>Same 12-track tracklist as above (no Blu-ray or KiT ALBUM).</p>
+  </div>
+
+  <!-- Profile -->
+  <div class="profile-box">
+    <strong>Profile</strong>
+    A six-member idol unit from Stardust Promotion, consisting of Kanami Tsujino, Julia An, Hitoka Sakai, Haruka Koizumi, Aki Suda, and Hiyori Yoshikawa. Their catchphrase is "Lock on to your heart!" Founded in April 2015 as Tokimeki♡ Sendenbu, they renamed to their current name in April 2020. In recent years they have produced a string of viral hits including <em>Suki! ~Chō ver~</em>, <em>Saijōkyū ni Kawaii no!</em>, and <em>Chō Saikyō</em>, attracting attention both in Japan and internationally.
+  </div>
+
+  <hr class="divider">
+
+  <!-- Q1 -->
+  <div class="question">── <em>Tokimeki Egao</em> is the work that closes out your 10th anniversary year. How was this past year for you?</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> The commemorative year kicked off with the release of the single <em>"Sekai de Ichiban Idol"</em> (the first track on <em>Tokimeki Egao</em>), and during the tour we were able to fill venues that we couldn't fill back when we first started. It felt like a special year where we got to settle some old scores, in the best way.</p>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> In Osaka too, we were able to perform at Osaka-jo Hall for the tour finale. Also, in 2025 <em>"Chō Saikyō"</em> went viral and we got a lot of TV appearances — but it turned out a surprising number of people didn't know we'd been going for 10 years. Whenever we'd say "It's our 10th anniversary year," people would react with "You've been doing this that long? That's amazing. You've really worked hard." Being able to say with pride, "Yes, we've been doing this for 10 years" made me really happy.</p>
+
+  <!-- Q2 -->
+  <div class="question">── Over those 10 years, a lot must have happened. What's the one thing that comes to mind most?</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> For me, it's <em>"Suki!"</em> going viral — it reached people overseas too. Just recently I saw G-DRAGON playing the song at his own live concert and dancing to it, and I thought, "Wow, it's reached even that far!" It's really wonderful that it reached people who had no idea who we were, and that it's being used like a global anthem. When <em>"Suki!"</em> first went viral, it felt like the song was walking on its own without us — but then when <em>"Saijōkyū ni Kawaii no!"</em> and <em>"Chō Saikyō"</em> also went viral, it became more like "Cho Tokimeki♡ Sendenbu — the group that sings Saijōkyū." I'm really grateful that so many people came to know us that way.</p>
+
+  <!-- Q3 -->
+  <div class="question">── You keep making things go viral, one after another. What's the secret?</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> We study it every day, but... (laughs)</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> We honestly have no idea what the formula is (laughs).</p>
+
+  <!-- Q4 -->
+  <div class="question">── I read in a previous interview that with <em>"Chō Saikyō"</em>, there was some strategy involved — picking which part to highlight, and choreography that even people who aren't good at dancing could join in with without actually dancing.</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> The (choreography strategy) was Hito-chan (Sakai)'s idea... As for the part of the song that went viral, sure, there may have been some strategy behind it, but the "you don't have to dance" thing came about naturally... or rather, it came from the couple who originally posted it. They shot it in a way that didn't require dancing, and because of that, lots of people started copying the format. So honestly, you never know where a viral moment is going to come from.</p>
+  <p class="speech"><span class="speaker">Oharu:</span> We're still figuring it out.</p>
+
+  <!-- Q5 -->
+  <div class="question">── Have there been strategies that didn't work out?</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> Loads of them. With <em>"Chō Saikyō"</em>, we thought, let's not just do the chorus — let's try the B-section too. And then it was the B-section that went viral. So now people think the B-section IS the chorus (laughs).</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> With <em>"Chō Saikyō"</em>, Hito-chan tried posting different sections of the song. And for some reason, the B-section — <em>"The camera roll on your phone is full of me, isn't it!?"</em> — got an insane number of likes. So she told us, "This might be the one!?" and we thought, let's try filming it as a group too. And then it just exploded.</p>
+
+  <!-- Q6 -->
+  <div class="question">── You mentioned <em>"Suki!"</em> earlier — including the re-arranged re-recording, <em>"Suki! ~Chō ver~"</em>. Do you know why it caught on internationally?</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> <em>"Suki!"</em> was a song we performed regularly around 2018, but as for why it went viral... maybe the oshi-katsu (fandom culture) boom?</p>
+  <p class="speech"><span class="speaker">Oharu:</span> Yeah, I think so. It started with fans channeling their feelings for their oshi into the song and filming themselves with it — but we genuinely had no idea it was happening at first. We really did nothing.</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> We kind of jumped on the wave once we saw it. We re-recorded the "~Chō ver~" with all six of us, shot a music video, made new costumes...</p>
+
+  <!-- Q7 -->
+  <div class="question">── Being able to react so quickly — was that what made the difference?</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> We'd never gone viral before, so it was like — grab this chance while we can see it! There was a real momentum to it. It was so much fun.</p>
+  <p class="speech"><span class="speaker">Oharu:</span> Just ride every wave that comes.</p>
+
+  <!-- Q8 -->
+  <div class="question">── That was a real turning point. But speaking of turning points — deciding to continue as a group when you were originally supposed to be limited-run was also a major one, wasn't it?</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> That decision... there was this moment on stage, in front of the fans, where each of us had to publicly declare whether we wanted the group to continue or if we were done. I was in tears saying "I want to keep going."</p>
+
+  <!-- Q9 -->
+  <div class="question">── At that time, did you think the group would last 10 years?</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> Not at all (laughs).</p>
+  <p class="speech"><span class="speaker">Oharu:</span> We had no idea when it would end (laughs).</p>
+
+  <!-- Q10 -->
+  <div class="question">── Did that sense of uncertainty keep you on your toes, in a good way?</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> Did it keep us on our toes...? (laughs)</p>
+  <p class="speech"><span class="speaker">Oharu:</span> I think everyone was just anxious (laughs).</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> Hmm!?</p>
+  <p class="speech"><span class="speaker">Oharu:</span> I was anxious, for sure (laughs).</p>
+
+  <!-- Q11 -->
+  <div class="question">── Those experiences are what brought you to where you are now. Let's talk about <em>Tokimeki Egao</em>. First, what kind of album did you want to make?</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> Every song on this album is different — it really is a collection of gems. There's a single concept of "youth," but within that you have innocent love songs and cool, confident love songs; sparkly youth anthems and bittersweet ones. Since the release is in March — springtime — there are also songs themed around encounters and farewells. It's packed with songs that fit all kinds of situations. I really think this is exactly what an album should feel like, and it's the perfect way to close out our 10th anniversary year. Also, the songs have gotten... harder (laughs). The difficulty level goes up every time, doesn't it?</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> We record in a pretty compressed timeframe, so it's a scramble (laughs). Every week there's a new task — like, "Next, this one!" Sometimes two recording sessions back-to-back.</p>
+
+  <!-- Q12 -->
+  <div class="question">── Was there a particular song on this album that you found difficult?</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> For me it was the rapid-fire rap section in <em>"JIRI JIRI"</em> — it was incredibly hard. The note values are tiny and it's so fast. I thought, "Am I going to get the rap part...?" but I didn't, so I was relieved (laughs).</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> Who got it?</p>
+  <p class="speech"><span class="speaker">Oharu:</span> Aki-chan (Suda). She sang it smoothly, no problem.</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> Yeah, even in rehearsals she was flying through it.</p>
+
+  <!-- Q13 -->
+  <div class="question">── How about you, Hiyorin?</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> <em>"Born To Be Smile"</em>. The key is so high that the moment I finished recording, my throat just seized up and started squeaking (laughs).</p>
+
+  <!-- Q14 -->
+  <div class="question">── Brutal (laughs). Now, let's talk about the MVs. The school uniform looks in <em>"Egao de Chō Kansha"</em> were so cute. But I saw on your SNS what the staff said to you, Oharu...</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> They asked me, "You're okay with wearing a school uniform, right?" (laughs)</p>
+
+  <!-- Q15 -->
+  <div class="question">── Was it just you they asked?</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> The "older sister" team — Oharu, me, Kanamin, and Hito-chan.</p>
+  <p class="speech"><span class="speaker">Oharu:</span> They called us over with this very serious expression, and I thought, "What's wrong?" — and then it was, "So, the next MV has school uniforms. Is that okay? Just wanted to give you a heads-up." (laughs)</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> "Thought you might need some mental preparation." (laughs)</p>
+  <p class="speech"><span class="speaker">Oharu:</span> I was a little hurt, like... we're idols, surely school uniforms are fine!</p>
+
+  <!-- Q16 -->
+  <div class="question">── Also, the MV for <em>"Himitsu no Fufufu"</em> — the ending theme for the anime <em>"Himitsu no Aikatsu Ring-hen"</em> — was so heartwarming, with the children appearing alongside you.</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> Filming with little kids was almost a first for us. It was only possible because of our work with <em>"Aikatsu."</em> When I was a child, I would look at idol big sisters and think they were so cute, that they had something I didn't, and I admired them so much. Thinking that I could now be on that side — it made me so excited. And the kids' eyes were just sparkling — so cute.</p>
+
+  <!-- Q17 -->
+  <div class="question">── Did you get to play with the children?</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> Before we came into the studio, you could hear squealing and shrieking from outside. But the moment we walked in... (silence). They froze up from nerves. Like, "They're real!" (laughs)</p>
+  <p class="speech"><span class="speaker">Oharu:</span> *gasp* — (laughs)</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> The kids were recruited through a general public call, and some of their moms are Sendenbuin (fans of ours), so I think that might have added to the overwhelm.</p>
+
+  <!-- Q18 -->
+  <div class="question">── On a different note — not about MVs, but one thing that stands out is how many spoken-word dialogue sections your songs have. Isn't delivering lines difficult?</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> We don't get that many, actually.</p>
+  <p class="speech"><span class="speaker">Oharu:</span> We're on the "more singing parts than dialogue parts" team.</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> For this album though, I have a line in <em>"Watashi ga Choco desu♡"</em> — "Take it before I melt!" — and honestly, while I was recording it, I was convinced it would never be assigned to me.</p>
+
+  <!-- Q19 -->
+  <div class="question">── For Cho Tokimeki♡ Sendenbu, every member records everything first, and then the vocal assignments are decided. How could you predict it wouldn't be yours?</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> I never think any given line will be mine (laughs)! So when the assignments come out and I get the finished audio, it's always like, "Oh, that bit is me — okay okay okay..." But this time it was, "Oh wait, that's me... no way! Okay then, okay okay!" (laughs)</p>
+  <p class="speech"><span class="speaker">Oharu:</span> What kind of emotional journey is that? (laughs)</p>
+
+  <!-- Q20 -->
+  <div class="question">── Do they ever explain the criteria for how vocal assignments are decided?</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> No idea. It's probably based on image and balance.</p>
+
+  <!-- Q21 -->
+  <div class="question">── So you can't really study for it or strategize.</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> Never been able to. Not once (laughs).</p>
+
+  <!-- Q22 -->
+  <div class="question">── Do you ever feel frustrated when a part you wanted goes to someone else?</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> I might have a preference, but it's more of a "Oh, it wasn't me... ah well." Whatever you're given is everything, really. And when you hear a member singing it, you think, "That sounds so good!"</p>
+  <p class="speech"><span class="speaker">Oharu:</span> I don't feel frustrated at all. I've learned to accept it and move on (laughs).</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> Though maybe back in the day there was a little frustration.</p>
+  <p class="speech"><span class="speaker">Oharu:</span> There was, there was. Like, "I barely sing in this one."</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> I think that feeling has completely disappeared now. Way back before the viral era, I used to think that if I had fewer lines, I'd lose my place in the group. I had no confidence at all, so I was finding my sense of worth in the vocal assignments. There was a period where I'd hit a wall about it — "I hate this!" But as I gained experience and started understanding what I could contribute to the group, I think I was freed from that attachment. This time, in <em>"Egao de Chō Kansha,"</em> there's a line — <em>"Smiling, I'll make miracles / The future is so bright it dazzles me!"</em> — that I absolutely loved and recorded over and over until I was satisfied. But it went to Aki-chan, and when I heard the finished version, I thought, "That's exactly right — that's perfect!" Each of us really does have the parts that are right for us.</p>
+
+  <!-- Q23 -->
+  <div class="question">── You truly recognize and appreciate each other. Now — a song that surprised you: <em>"Heart na Mune no Uchi♡"</em>, written by Kiyoryu-jin (清竜人), where every single line ends with ♡...</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> Tokisen has a lot of songs like that, so it didn't shock me. We've never had quite that many ♡s before, but our love songs are generally pretty intense.</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> That's true. But having the ♡ there makes the ends of lines sort of bounce — like a little "!" or a catch in the voice — and it put me in the mood to strike a cutesy pose while singing.</p>
+  <p class="speech"><span class="speaker">Oharu:</span> It gives the song a color, you know. The song has a real personality to it.</p>
+
+  <!-- Q24 -->
+  <div class="question">── Speaking of personality — <em>"Suki Suki Sukippu!"</em> was written by Maguro Taniguchi of KANA-BOON. It has a real KANA-BOON flavor to it.</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> I feel almost honored to say this, but Maguro-san has basically become "the Tokisen person" at this point.</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> He also wrote "Endless," "Memories," "Shitaki no Koi"...</p>
+
+  <!-- Q25 -->
+  <div class="question">── You'll be performing at <em>JAPAN JAM 2026</em> on Saturday May 2nd — it sounds like a perfect fit for a rock festival.</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> We haven't done many rock festivals like Japan Jam before.</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> We've wanted to for so long.</p>
+  <p class="speech"><span class="speaker">Oharu:</span> This is our first Japan Jam. The setlist is going to be crucial.</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> We keep discussing among the members — "What do you think would work? What's our strategy?" (laughs). People tend to think of Tokisen as a love song group, so I really want to push the youth anthem side of us more. Actually, a lot of Sendenbuin love our youth songs. The strategy is: get them with the love songs, then hold them with the youth anthems! (laughs)</p>
+
+  <!-- Q26 -->
+  <div class="question">── Can't wait to see what the setlist looks like! And here in Kansai, on Tuesday May 5th (a holiday), you have <em>"FM Osaka 'Oshitai Yume' — Cho Tokimeki♡ Sendenbu no Meccha Wakarimi~!! Chō♡ Wakarimi~ting!! Vol.2 supported by JR Tokai"</em> at Zepp Namba. How do you feel about Osaka?</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> It's basically our second hometown. Vol.1 sold out, so they're letting us do Vol.2!</p>
+  <p class="speech"><span class="speaker">Oharu:</span> There are special segments you can only experience at a live show. Last time we did Russian Takoyaki roulette. There's definitely a playful spirit to it (laughs).</p>
+
+  <!-- Q27 -->
+  <div class="question">── And at the end of March, on Saturday March 28th and Sunday 29th, <em>"Tokimeki♡ Haru no Harestage 2026"</em> takes place at Pia Arena MM. Plus, Hiyorin, your 1st photo book comes out on March 18th, with a handshake event in Osaka on Sunday April 5th.</div>
+
+  <p class="speech"><span class="speaker">Hiyorin:</span> It was shot in Okinawa. The title is <em>"Hiyorinnpo,"</em> and it really is a book that's very "me." I was a bit hesitant about a photo book at first — I kept thinking, "Is there really demand for photos of just me?" (laughs) But they let me include lots of unique, personal items, and it's very colorful — I really feel like we made exactly the book I wanted to make. The weather was beautiful, the locations were gorgeous, and the photos came out really cute.</p>
+
+  <!-- Q28 -->
+  <div class="question">── Finally, looking ahead — Julia An will graduate at the <em>"Tokimeki♡ Haru no Harestage 2026"</em> shows in March, and from April you'll be a five-member group. What are your goals and ambitions going forward?</div>
+
+  <p class="speech"><span class="speaker">Oharu:</span> Even as five members, we'll be doing lots of lives — rock festivals and other challenges we've never taken on before, so I'm really excited. Without losing the positive spirit we have now, we're in a preparation phase right now where we're working incredibly hard. So please look forward to April and beyond, and keep rooting for us! Also, something we've been talking about among the members is wanting to put out hit songs tied to seasons and occasions. We've always wanted this, but — for summer, we want something like ORANGE RANGE's "Ikenai Taiyō" (laughs).</p>
+  <p class="speech" style="color:#888; font-style:italic;">── Very specific (laughs).</p>
+  <p class="speech"><span class="speaker">Oharu:</span> And for winter, something like Hiromi Iwasaki's "Gerende ga Tokeru hodo Koi Shitai" — the kind of song that absolutely plays at every pool or beach house in summer, or every ski resort in winter (laughs). Having something like <em>"Watashi ga Choco desu♡"</em> for Valentine's Day — having those seasonal staples might be the next step forward for us.</p>
+  <p class="speech" style="color:#888; font-style:italic;">── So what can we expect from you this summer, then? (laughs)</p>
+  <p class="speech"><span class="speaker">Oharu:</span> ...<em>"Tokimeki Taiyō"</em> (Tokimeki Sun)!? (laughs)</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> "Tokimeki Taiyo~!" (I want to make your heart flutter~!)</p>
+  <p class="speech" style="color:#888; font-style:italic;"><strong>Both:</strong> Ohhh!</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> We might just have a new song (laughs).</p>
+  <p class="speech" style="color:#888; font-style:italic;">── We look forward to it (laughs). What about you, Hiyorin?</p>
+  <p class="speech"><span class="speaker">Hiyorin:</span> I want to make everyone feel more at ease. I want to be able to say with a big voice, "Come with us, follow us!" Looking back, I really feel like what lies on the other side of every challenge is something huge. Juri's graduation is... a big decision she made for herself, and for us it's also a great sadness — but I want us to overcome that high wall, find a new stage waiting on the other side, and make everyone feel like they want to follow us even more. That's what I'll be working toward.</p>
+
+  <hr class="divider">
+
+  <div class="credits">
+    Text: Masako Fukuda<br>
+    (Updated March 25, 2026)
+  </div>
+
+  <!-- Live section -->
+  <div class="live-box">
+    <h2>Live Information</h2>
+    <div class="live-inner">
+
+      <div class="live-event">
+        <strong>Tokimeki♡ Haru no Harestage 2026</strong>
+        Tickets on sale · P-code: 317-896<br>
+        Sat. March 28 @ 17:00 / Sun. March 29 @ 15:00<br>
+        Pia Arena MM<br>
+        Reserved seat: ¥9,800 / Seated reserved: ¥9,800<br>
+        Enquiries: Sogo Tokyo ■ 03-3405-9999
+      </div>
+
+      <div class="live-event">
+        <strong>Cho Tokimeki♡ Sendenbu Hiyori Yoshikawa 1st Photobook Release Event</strong>
+        Sun. April 5 @ 14:00<br>
+        Kinokuniya Bookstore Grand Front Osaka — Special in-store venue<br>
+        Enquiries: Kinokuniya Grand Front Osaka ■ 06-7730-8451
+      </div>
+
+      <div class="live-event">
+        <strong>JAPAN JAM 2026</strong>
+        Sat. May 2 @ 11:30<br>
+        Soma Sports Park, Chiba<br>
+        <em>Line-up includes:</em> Oishikurumelonpan / OddRe: / ORANGE RANGE / Creepy Nuts / Creephyp / go!go!vanillas / 35.7 / SHISHAMO / Juice=Juice / Suri / Cho Tokimeki♡ Sendenbu / This is LAST / and many more<br>
+        <em>DJ:</em> DJ Wa
+      </div>
+
+      <div class="live-event">
+        <strong>FM Osaka "Oshitai Yume" — Cho Tokimeki♡ Sendenbu no Meccha Wakarimi~!! Chō♡ Wakarimi~ting!! Vol.2 supported by JR Tokai</strong>
+        Tue. May 5 (Holiday) @ 17:30<br>
+        Zepp Namba (OSAKA)<br>
+        1F Standing: ¥7,150 / 2F Reserved seat: ¥7,150 (drink charge separate)<br>
+        Enquiries: Kyodo Information ■ 0570-200-888
+      </div>
+
+      <div class="live-event">
+        <strong>GREEN FLASH Fes 2026</strong>
+        Sat. May 30 @ 11:00<br>
+        Shibamasa World<br>
+        Adult: ¥9,900 / Junior/Senior high: ¥6,600 / Elementary: ¥3,300<br>
+        <em>Line-up includes:</em> Koda Kumi / Golden Bomber / Tani Yuuki / Cho Tokimeki♡ Sendenbu / Tokyo Ska Paradise Orchestra / Tokunaga Hideaki / Hirai Dai<br>
+        Enquiries: Sunrise Promotion Hokuriku ■ 025-246-3939
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footnote">
+    English translation of original interview published on <a href="https://kansai.pia.co.jp/interview/music/2026-03/tokisen.html" target="_blank">pia Kansai Web</a>.<br>
+    Images © PIA Corporation. Translation for fan reference only.
+  </div>
+
+</div>
+</body>
+</html>
